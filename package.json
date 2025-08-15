@@ -1,0 +1,17 @@
+{
+  "name": "exportmongodbdatabase",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "export": "node export.js",
+    "restore": "node restore.js"
+  },
+  "author": "Prafull Singh",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bson": "^6.10.1",
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.9.1"
+  }
+}
